@@ -1,0 +1,7 @@
+dokter,spesialisasi,jenis_tindakan,tarif_per_pasien_rp,persen_jasa_dokter,jumlah_pasien_januari,total_pendapatan_klinik_rp,jasa_dokter_rp
+Dr. Andi Kusuma,Dokter Umum,Konsultasi umum,150000,30%,187,,
+Dr. Andi Kusuma,Dokter Umum,Tindakan minor (jahit & rawat luka),350000,40%,89,,
+Dr. Sari Dewi,Dokter Gizi,Konsultasi gizi & diet,200000,35%,124,,
+Dr. Sari Dewi,Dokter Gizi,Konsultasi umum,150000,30%,63,,
+Dr. Budi Santoso,Dokter Umum,Konsultasi BPJS,80000,25%,412,,
+Dr. Budi Santoso,Dokter Umum,Konsultasi umum (non-BPJS),150000,30%,58,,

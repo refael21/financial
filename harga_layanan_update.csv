@@ -1,0 +1,13 @@
+kode,nama_layanan,kategori,harga_lama_rp,kenaikan_persen,harga_baru_rp,berlaku_mulai,status
+KL-01,Konsultasi umum,Konsultasi,150000,10%,,2025-02-01,Perlu diupdate
+KL-02,Konsultasi gizi & diet,Konsultasi,200000,10%,,2025-02-01,Perlu diupdate
+KL-03,Konsultasi BPJS,Konsultasi,80000,0%,80000,2025-02-01,Tidak berubah
+KL-04,Konsultasi dokter spesialis,Konsultasi,350000,10%,,2025-02-01,Perlu diupdate
+TM-01,Tindakan minor (jahit luka),Tindakan Medis,350000,15%,,2025-02-01,Perlu diupdate
+TM-02,Nebulisasi / inhalasi,Tindakan Medis,120000,15%,,2025-02-01,Perlu diupdate
+TM-03,Suntik vitamin / injeksi,Tindakan Medis,180000,15%,,2025-02-01,Perlu diupdate
+TM-04,Pemasangan infus,Tindakan Medis,250000,15%,,2025-02-01,Perlu diupdate
+TM-05,Rawat luka bakar,Tindakan Medis,450000,15%,,2025-02-01,Perlu diupdate
+OB-01,Obat generik (per resep),Obat,50000,5%,,2025-02-01,Perlu diupdate
+OB-02,Obat paten (per resep),Obat,150000,5%,,2025-02-01,Perlu diupdate
+OB-03,Vitamin & suplemen,Obat,75000,5%,,2025-02-01,Perlu diupdate

@@ -1,0 +1,49 @@
+tanggal,no_transaksi,keterangan,kategori,jenis,jumlah_rp,metode_bayar,bukti_tersedia,keterangan_bukti
+2025-01-02,TRX-001,Pendapatan pasien - Dr. Andi (konsultasi umum),Pendapatan Jasa Medis,Masuk,4750000,Tunai,Ya,Struk kasir
+2025-01-02,TRX-002,Pendapatan pasien - Dr. Sari (konsultasi gizi),Pendapatan Jasa Medis,Masuk,3200000,Transfer,Ya,Bukti transfer
+2025-01-02,TRX-003,Pendapatan pasien - Dr. Budi (BPJS - batch pagi),Pendapatan BPJS,Masuk,2880000,BPJS,Ya,Klaim BPJS
+2025-01-02,TRX-004,Pembelian obat & alkes - Apotek Kimia Farma,Biaya Operasional,Keluar,18500000,Transfer,Ya,Invoice apotek
+2025-01-02,TRX-005,Gaji harian admin & perawat (5 orang),Biaya SDM,Keluar,3750000,Tunai,Tidak,Daftar hadir tidak ditandatangani
+2025-01-02,TRX-006,Biaya kebersihan & laundry linen,Biaya Operasional,Keluar,1200000,Tunai,Ya,Nota vendor
+2025-01-03,TRX-007,Pendapatan pasien - Dr. Andi (konsultasi umum),Pendapatan Jasa Medis,Masuk,5100000,Tunai,Ya,Struk kasir
+2025-01-03,TRX-008,Pendapatan pasien - Dr. Andi (tindakan minor),Pendapatan Jasa Medis,Masuk,7000000,Tunai,Ya,Struk kasir
+2025-01-03,TRX-009,Pendapatan pasien - Dr. Sari (konsultasi umum),Pendapatan Jasa Medis,Masuk,2850000,Kartu Debit,Ya,Struk EDC
+2025-01-03,TRX-010,Klaim BPJS cair - batch minggu 4 Desember,Pendapatan BPJS,Masuk,21600000,Transfer,Ya,Bukti transfer BPJS
+2025-01-03,TRX-011,Servis genset & instalasi listrik,Biaya Pemeliharaan,Keluar,4500000,Tunai,Tidak,Nota hilang
+2025-01-03,TRX-012,Pembelian masker & APD stok bulan ini,Biaya Operasional,Keluar,2750000,Tunai,Ya,Nota toko medis
+2025-01-04,TRX-013,Pendapatan pasien - Dr. Budi (BPJS - batch pagi),Pendapatan BPJS,Masuk,3520000,BPJS,Ya,Klaim BPJS
+2025-01-04,TRX-014,Pendapatan pasien - Dr. Andi (konsultasi umum),Pendapatan Jasa Medis,Masuk,4200000,Tunai,Ya,Struk kasir
+2025-01-04,TRX-015,Pendapatan pasien - Dr. Sari (konsultasi gizi),Pendapatan Jasa Medis,Masuk,4800000,Transfer,Ya,Bukti transfer
+2025-01-04,TRX-016,Bayar tagihan listrik bulan Desember,Biaya Utilitas,Keluar,8750000,Transfer,Ya,Struk PLN
+2025-01-04,TRX-017,Bayar sewa gedung klinik (Januari),Biaya Tetap,Keluar,22000000,Transfer,Ya,Kwitansi sewa
+2025-01-04,TRX-018,Pembelian ATK & perlengkapan kantor,Biaya Operasional,Keluar,875000,Tunai,Ya,Nota toko
+2025-01-06,TRX-019,Pendapatan pasien - Dr. Andi (tindakan minor),Pendapatan Jasa Medis,Masuk,10500000,Tunai,Ya,Struk kasir
+2025-01-06,TRX-020,Pendapatan pasien - Dr. Sari (konsultasi umum),Pendapatan Jasa Medis,Masuk,3150000,Kartu Kredit,Ya,Struk EDC
+2025-01-06,TRX-021,Pendapatan pasien - Dr. Budi (BPJS - batch pagi),Pendapatan BPJS,Masuk,2240000,BPJS,Ya,Klaim BPJS
+2025-01-06,TRX-022,Pembelian obat - Apotek K24,Biaya Operasional,Keluar,9750000,Transfer,Ya,Invoice apotek
+2025-01-06,TRX-023,Konsumsi rapat manajemen bulanan,Biaya Operasional,Keluar,1850000,Tunai,Ya,Struk restoran
+2025-01-06,TRX-024,Bayar premi asuransi inventaris klinik,Biaya Tetap,Keluar,3500000,Transfer,Ya,Kwitansi asuransi
+2025-01-07,TRX-025,Pendapatan pasien - Dr. Andi (konsultasi umum),Pendapatan Jasa Medis,Masuk,6300000,Tunai,Ya,Struk kasir
+2025-01-07,TRX-026,Pendapatan pasien - Dr. Budi (BPJS - batch pagi),Pendapatan BPJS,Masuk,4160000,BPJS,Ya,Klaim BPJS
+2025-01-07,TRX-027,Pendapatan pasien - Dr. Sari (konsultasi gizi),Pendapatan Jasa Medis,Masuk,5600000,Transfer,Ya,Bukti transfer
+2025-01-07,TRX-028,Bayar internet & telepon bulanan,Biaya Utilitas,Keluar,1350000,Transfer,Ya,Invoice ISP
+2025-01-07,TRX-029,Gaji harian admin & perawat (5 orang),Biaya SDM,Keluar,3750000,Tunai,Ya,Daftar hadir
+2025-01-07,TRX-030,Pembelian cairan infus & perlengkapan medis,Biaya Operasional,Keluar,11200000,Transfer,Tidak,Invoice belum diterima dari vendor
+2025-01-08,TRX-031,Pendapatan pasien - Dr. Andi (konsultasi umum),Pendapatan Jasa Medis,Masuk,5550000,Tunai,Ya,Struk kasir
+2025-01-08,TRX-032,Pendapatan pasien - Dr. Andi (tindakan minor),Pendapatan Jasa Medis,Masuk,8750000,Tunai,Ya,Struk kasir
+2025-01-08,TRX-033,Pendapatan pasien - Dr. Sari (konsultasi umum),Pendapatan Jasa Medis,Masuk,2700000,Kartu Debit,Ya,Struk EDC
+2025-01-08,TRX-034,Pendapatan pasien - Dr. Budi (BPJS - batch pagi),Pendapatan BPJS,Masuk,2880000,BPJS,Ya,Klaim BPJS
+2025-01-08,TRX-035,Beli perlengkapan sterilisasi alat,Biaya Operasional,Keluar,3200000,Tunai,Ya,Nota distributor
+2025-01-08,TRX-036,Biaya jasa akuntan eksternal,Biaya Profesional,Keluar,5000000,Transfer,Ya,Invoice akuntan
+2025-01-09,TRX-037,Pendapatan pasien - Dr. Andi (konsultasi umum),Pendapatan Jasa Medis,Masuk,4950000,Tunai,Ya,Struk kasir
+2025-01-09,TRX-038,Pendapatan pasien - Dr. Sari (konsultasi gizi),Pendapatan Jasa Medis,Masuk,6400000,Transfer,Ya,Bukti transfer
+2025-01-09,TRX-039,Pendapatan pasien - Dr. Budi (BPJS - batch pagi),Pendapatan BPJS,Masuk,3200000,BPJS,Ya,Klaim BPJS
+2025-01-09,TRX-040,Klaim BPJS cair - batch minggu 1,Pendapatan BPJS,Masuk,38400000,Transfer,Ya,Bukti transfer BPJS
+2025-01-09,TRX-041,Pembelian obat - Apotek Kimia Farma,Biaya Operasional,Keluar,21000000,Transfer,Ya,Invoice apotek
+2025-01-09,TRX-042,Bayar tagihan air PDAM,Biaya Utilitas,Keluar,680000,Transfer,Ya,Struk PDAM
+2025-01-10,TRX-043,Pendapatan pasien - Dr. Andi (tindakan minor),Pendapatan Jasa Medis,Masuk,12250000,Tunai,Ya,Struk kasir
+2025-01-10,TRX-044,Pendapatan pasien - Dr. Sari (konsultasi umum),Pendapatan Jasa Medis,Masuk,3600000,Kartu Kredit,Ya,Struk EDC
+2025-01-10,TRX-045,Pendapatan pasien - Dr. Budi (BPJS - batch pagi),Pendapatan BPJS,Masuk,2560000,BPJS,Ya,Klaim BPJS
+2025-01-10,TRX-046,Gaji harian admin & perawat (5 orang),Biaya SDM,Keluar,3750000,Tunai,Ya,Daftar hadir
+2025-01-10,TRX-047,Pembelian perlengkapan kebersihan,Biaya Operasional,Keluar,1450000,Tunai,Ya,Nota toko
+2025-01-10,TRX-048,Biaya marketing & promosi klinik (sosmed),Biaya Marketing,Keluar,4500000,Transfer,Ya,Invoice agency
